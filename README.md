@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> High thoughts must have high language.
+> My definition of success is control.
 >
-> — Aristophanes
+> — Kenneth Branagh
