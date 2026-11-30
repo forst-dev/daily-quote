@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> My definition of success is control.
+> One never does wrong by doing right.
 >
-> — Kenneth Branagh
+> — Norman Vincent Peale
