@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> One never does wrong by doing right.
+> He who knows how to wait need make no concessions.
 >
-> — Norman Vincent Peale
+> — Sigmund Freud
