@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> From morning till night, we should never rely on a single thing.
+> A leader leads by example, not by force.
 >
-> — Huang Po
+> — Sun Tzu
