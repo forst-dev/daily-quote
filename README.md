@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> A leader leads by example, not by force.
+> The salvation of the world lies in the human heart.
 >
-> — Sun Tzu
+> — Vaclav Havel
