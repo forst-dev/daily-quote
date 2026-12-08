@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> The salvation of the world lies in the human heart.
+> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
 >
-> — Vaclav Havel
+> — Earl Nightingale
