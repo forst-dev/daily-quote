@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.
+> Stop wasting time defending your problems and work on addressing them instead.
 >
-> — Earl Nightingale
+> — Celestine Chua
