@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Stop wasting time defending your problems and work on addressing them instead.
+> It's much better to do good in a way that no one knows anything about it.
 >
-> — Celestine Chua
+> — Leo Tolstoy
