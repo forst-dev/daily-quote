@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Nothing is really work unless you would rather be doing something else.
+> If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.
 >
-> — James Matthew Barrie
+> — Andrew Carnegie
