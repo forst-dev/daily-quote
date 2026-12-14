@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> To become what you are not, behave as you do not.
+> A goal is a dream with a deadline.
 >
-> — T.S. Eliot
+> — Napoleon Hill
