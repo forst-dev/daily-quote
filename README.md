@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> A goal is a dream with a deadline.
+> You are not only responsible for what you say, but also for what you do not say.
 >
-> — Napoleon Hill
+> — Martin Luther
