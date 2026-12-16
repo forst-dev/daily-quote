@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> You are not only responsible for what you say, but also for what you do not say.
+> A dream you dream alone is only a dream. A dream you dream together is reality.
 >
-> — Martin Luther
+> — Yoko Ono
