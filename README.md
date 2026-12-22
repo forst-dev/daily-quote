@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.
+> Facts are the enemy of truth.
 >
-> — Mother Teresa
+> — Miguel de Cervantes
