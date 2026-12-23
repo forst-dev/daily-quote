@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Facts are the enemy of truth.
+> You are not only responsible for what you say, but also for what you do not say.
 >
-> — Miguel de Cervantes
+> — Martin Luther
