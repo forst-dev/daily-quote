@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.
+> Change is hardest at the beginning, messiest in the middle and best at the end.
 >
-> — Eric Hoffer
+> — Robin Sharma
