@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Preoccupied with a single leaf you won't see the tree.
+> It's your life-but only if you make it so.
 >
-> — Unknown
+> — Eleanor Roosevelt
