@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> It's your life-but only if you make it so.
+> It is the power of thought that gives man power over nature.
 >
-> — Eleanor Roosevelt
+> — Hans Christian Andersen
