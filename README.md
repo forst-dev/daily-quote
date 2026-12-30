@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> The difference between winning and losing is most often not quitting.
+> Failure is feedback. Learn from it and move on.
 >
-> — Walt Disney
+> — Jack Butcher
