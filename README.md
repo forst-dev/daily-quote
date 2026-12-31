@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> Failure is feedback. Learn from it and move on.
+> If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
 >
-> — Jack Butcher
+> — Unknown
