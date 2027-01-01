@@ -1,4 +1,4 @@
 ## 🌅 오늘의 명언
-> If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.
+> Most people achieved their greatest success one step beyond what looked like their greatest failure.
 >
-> — Unknown
+> — Brian Tracy
